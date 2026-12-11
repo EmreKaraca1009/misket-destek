@@ -67,6 +67,9 @@
         </section>
         <section id="store">
           <h2>Google Play dan pembelian</h2>
+          <p>Pada build Android 1.0 (6), Google Play menangani proses pembelian dan pembayaran serta menyediakan informasi kepemilikan saat Anda memulihkan pembelian. Misket memverifikasi tanda terima yang ditandatangani Google Play di perangkat Anda sebelum memberikan akses ke konten yang dibeli.</p>
+          <p>Google memproses data kartu pembayaran dan Akun Google sesuai ketentuan privasinya sendiri. Build ini tidak meminta izin Android untuk akses internet langsung dari aplikasi dan tidak mengirimkan peristiwa pembelian dari aplikasi ke Unity.</p>
+          <h3 class="links">Pembelian pada build Android sebelumnya, 1.0 (3), 1.0 (4), dan 1.0 (5)</h3>
           <p>Misket terhubung ke Google Play melalui Unity In-App Purchasing (5.6) untuk menampilkan harga, menyelesaikan pembelian, dan memeriksa akses ke konten yang telah dibeli. Google memproses pembayaran melalui halaman pembayarannya sendiri. Untuk memverifikasi pembelian, Misket menerima tanda terima berisi detail produk dan transaksi dari Google Play.</p>
           <p>Unity dapat memproses informasi pembelian seperti produk, harga, mata uang, dan ID transaksi, pengenal aplikasi, pengguna, perangkat atau sesi, serta informasi teknis seperti model perangkat, versi Android, dan bahasa. Unity dapat memperkirakan lokasi pada tingkat negara dari alamat IP. Data ini digunakan untuk pembelian, pelaporan penjualan, dan pemecahan masalah. Unity menyatakan bahwa data yang dikumpulkan SDK-nya dienkripsi selama transmisi.</p>
           <p>Unity menyatakan bahwa data transaksi disimpan selama diperlukan untuk menyediakan layanan dan log layanan pembelian disimpan selama 30 hari. Unity dapat menyimpan ID transaksi untuk mencegah pemrosesan ganda dan melaporkan penjualan. Google mengelola catatan pembayaran dan pesanannya sendiri berdasarkan ketentuan privasinya.</p>
@@ -74,7 +77,7 @@
         </section>
         <section id="technical">
           <h2>Log kerusakan dan diagnostik</h2>
-          <p>Unity Engine Diagnostics diaktifkan pada build Android 1.0 (3) dan 1.0 (4). Unity dapat menerima log kerusakan, data diagnostik teknis, informasi aplikasi dan perangkat, serta pengenal instalasi untuk menyelidiki kerusakan dan kesalahan dan menilai stabilitas aplikasi. Jika Anda menggunakan build 1.0 (5), Unity Engine Diagnostics dinonaktifkan. SDK pembelian Unity masih dapat mengumpulkan data kesalahan dan performanya sendiri.</p>
+          <p>Unity Engine Diagnostics diaktifkan pada build Android 1.0 (3) dan 1.0 (4). Unity dapat menerima log kerusakan, data diagnostik teknis, informasi aplikasi dan perangkat, serta pengenal instalasi untuk menyelidiki kerusakan dan kesalahan dan menilai stabilitas aplikasi. Jika Anda menggunakan build 1.0 (5), Unity Engine Diagnostics dinonaktifkan. SDK pembelian Unity masih dapat mengumpulkan data kesalahan dan performanya sendiri. Jika Anda menggunakan build 1.0 (6), Unity Engine Diagnostics dinonaktifkan.</p>
           <p>Unity menyatakan bahwa masa penyimpanan standar data pribadi di Engine Diagnostics adalah 90 hari. Anda dapat menghubungi pengembang untuk meminta akses ke atau penghapusan data tersebut.</p>
           <p><a href="https://docs.unity.com/en-us/cloud/developer-data/privacy-overview">Informasi privasi Unity Engine Diagnostics</a> · <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Kebijakan privasi Unity untuk pemain</a></p>
         </section>

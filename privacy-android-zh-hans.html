@@ -67,6 +67,9 @@
         </section>
         <section id="store">
           <h2>Google Play 与购买</h2>
+          <p>在 Android 构建版本 1.0 (6) 中，Google Play 负责结账和处理付款，并在你恢复购买时提供已购内容的信息。Misket 在你的设备上验证由 Google Play 签名的收据，再开放对已购内容的访问权限。</p>
+          <p>Google 根据自身的隐私条款处理支付卡和 Google 账号信息。此构建版本不请求让应用直接访问互联网的 Android 权限，应用也不会向 Unity 发送购买事件。</p>
+          <h3 class="links">早期 Android 构建版本 1.0 (3)、1.0 (4) 和 1.0 (5) 中的购买</h3>
           <p>Misket 通过 Unity In-App Purchasing（5.6）连接 Google Play，以显示价格、完成购买并验证对已购内容的访问权限。Google 通过自己的结账界面处理付款。为验证购买，Misket 会收到 Google Play 提供的包含商品和交易详情的收据。</p>
           <p>Unity 可能处理商品、价格、币种和交易 ID 等购买信息，应用、用户、设备或会话标识符，以及设备型号、Android 版本和语言等技术信息。Unity 可能根据 IP 地址推断国家级别的大致位置。这些数据用于购买、销售报告和故障排查。Unity 表示，其 SDK 收集的数据在传输过程中经过加密。</p>
           <p>Unity 表示，交易数据会保留至不再为提供服务所需为止，而购买服务日志保留30天。Unity 可能会保留交易 ID，用于避免重复处理并生成销售报告。Google 根据其隐私条款管理自身的付款和订单记录。</p>
@@ -74,7 +77,7 @@
         </section>
         <section id="technical">
           <h2>崩溃日志与诊断</h2>
-          <p>Android 构建版本 1.0 (3) 和 1.0 (4) 已启用 Unity Engine Diagnostics。Unity 可能收到崩溃日志、技术诊断数据、应用和设备信息以及安装标识符，以调查崩溃和错误并评估应用稳定性。如果你使用的是构建版本 1.0 (5)，Unity Engine Diagnostics 为停用状态。Unity 的购买 SDK 仍可能收集自身的错误和性能数据。</p>
+          <p>Android 构建版本 1.0 (3) 和 1.0 (4) 已启用 Unity Engine Diagnostics。Unity 可能收到崩溃日志、技术诊断数据、应用和设备信息以及安装标识符，以调查崩溃和错误并评估应用稳定性。如果你使用的是构建版本 1.0 (5)，Unity Engine Diagnostics 为停用状态。Unity 的购买 SDK 仍可能收集自身的错误和性能数据。 如果你使用的是构建版本 1.0 (6)，Unity Engine Diagnostics 为停用状态。</p>
           <p>Unity 表示，Engine Diagnostics 中个人数据的默认保留期限为90天。你可以联系开发者，请求访问或删除这些数据。</p>
           <p><a href="https://docs.unity.com/en-us/cloud/developer-data/privacy-overview">Unity Engine Diagnostics 隐私说明</a> · <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 的玩家隐私政策</a></p>
         </section>

@@ -67,6 +67,9 @@
         </section>
         <section id="store">
           <h2>Google Play と購入</h2>
+          <p>Android ビルド 1.0 (6) では、Google Play が購入画面と支払いを処理し、購入の復元時に購入済みコンテンツの情報を提供します。Misket は、購入済みコンテンツへのアクセスを許可する前に、Google Play が署名した領収情報をお使いの端末上で確認します。</p>
+          <p>決済カードと Google アカウントの情報は、Google が自社のプライバシー条件に従って処理します。このビルドは、アプリからインターネットに直接アクセスするための Android の権限を要求せず、アプリから Unity に購入イベントを送信しません。</p>
+          <h3 class="links">以前の Android ビルド 1.0 (3)、1.0 (4)、1.0 (5) での購入</h3>
           <p>Misket は Unity In-App Purchasing（5.6）を通じて Google Play に接続し、価格の表示、購入の完了、購入済みコンテンツへのアクセスの確認を行います。支払いは Google が独自の購入画面で処理します。Misket は購入を確認するため、商品と取引の詳細を含む領収情報を Google Play から受け取ります。</p>
           <p>Unity は商品、価格、通貨、取引 ID などの購入情報、アプリ・ユーザー・端末・セッションの識別子、端末モデル、Android のバージョン、言語などの技術情報を処理する場合があります。Unity は IP アドレスからおおよその国を推定する場合があります。これらのデータは購入処理、売上報告、問題の調査に利用されます。Unity によると、SDK が収集するデータは通信時に暗号化されます。</p>
           <p>Unity によると、取引データはサービスの提供に必要な期間、購入サービスのログは30日間保持されます。重複処理の防止と売上報告のため、Unity が取引 ID を保持する場合があります。Google は支払いと注文の記録を、自社のプライバシー条件に従って管理します。</p>
@@ -74,7 +77,7 @@
         </section>
         <section id="technical">
           <h2>クラッシュログと診断</h2>
-          <p>Android ビルド 1.0 (3) と 1.0 (4) では、Unity Engine Diagnostics が有効です。Unity は、クラッシュやエラーを調査し、アプリの安定性を評価するため、クラッシュログ、技術的な診断データ、アプリと端末の情報、インストール識別子を受け取る場合があります。ビルド 1.0 (5) を使用している場合、Unity Engine Diagnostics は無効です。Unity の購入 SDK は引き続き独自のエラー情報やパフォーマンスデータを収集する場合があります。</p>
+          <p>Android ビルド 1.0 (3) と 1.0 (4) では、Unity Engine Diagnostics が有効です。Unity は、クラッシュやエラーを調査し、アプリの安定性を評価するため、クラッシュログ、技術的な診断データ、アプリと端末の情報、インストール識別子を受け取る場合があります。ビルド 1.0 (5) を使用している場合、Unity Engine Diagnostics は無効です。Unity の購入 SDK は引き続き独自のエラー情報やパフォーマンスデータを収集する場合があります。 ビルド 1.0 (6) を使用している場合、Unity Engine Diagnostics は無効です。</p>
           <p>Unity によると、Engine Diagnostics における個人データの既定の保持期間は90日間です。このデータへのアクセスまたは削除を希望する場合は、開発者にお問い合わせください。</p>
           <p><a href="https://docs.unity.com/en-us/cloud/developer-data/privacy-overview">Unity Engine Diagnostics のプライバシー情報</a> · <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">プレイヤー向け Unity プライバシーポリシー</a></p>
         </section>
